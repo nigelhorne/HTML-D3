@@ -19,11 +19,11 @@ HTML::D3 - A simple Perl module for generating charts using D3.js.
 
 =head1 VERSION
 
-Version 0.31
+Version 0.32
 
 =cut
 
-our $VERSION = '0.31';
+our $VERSION = '0.32';
 
 # A Content-Security-Policy nonce: base64 or base64url, so it cannot end the
 # attribute it is written into.
@@ -1752,6 +1752,22 @@ LEGBLOCK
     var xLabels = Array.from(xMap.keys());
     var yLabels = Array.from(yMap.keys());
 
+    // Room for the row names: the widest is measured, and the left margin
+    // widened by taking from the plot (which keeps at least 40% of the
+    // width), so the names and the axis title do not run off the left edge.
+    (function() {
+        var probe = d3.select("#$svg_id").append("g").attr("class", "hm-y-axis")
+            .call(d3.axisLeft(d3.scaleBand().domain(yLabels).range([0, innerH])).tickSize(0));
+        var widest = 0;
+        try { widest = probe.node().getBBox().width; } catch (e) { widest = 0; }
+        probe.remove();
+        var want  = Math.ceil(widest) + 8 + (yLabelStr ? 22 : 0);
+        var spare = Math.max(0, innerW - 0.4 * $width);
+        var grow  = Math.min(Math.max(0, want - margin.left), spare);
+        margin.left += grow;
+        innerW      -= grow;
+    })();
+
     var maxV = d3.max(data, function(d) { return d.v; }) || 0;
     var colorScale = d3.scaleSequential($d3_interpolator)
         .domain(maxV === 0 ? [0, 1] : [0, maxV]);
@@ -1771,7 +1787,7 @@ LEGBLOCK
     g.append("g").attr("class", "hm-x-axis")
         .call(d3.axisTop(xScale).tickSize(0))
         .call(function(a) { a.select(".domain").remove(); });
-    g.append("g").attr("class", "hm-y-axis")
+    var yAxisG = g.append("g").attr("class", "hm-y-axis")
         .call(d3.axisLeft(yScale).tickSize(0))
         .call(function(a) { a.select(".domain").remove(); });
 
@@ -1784,10 +1800,13 @@ LEGBLOCK
             .text(xLabelStr);
     }
     if (yLabelStr) {
+        // Turned a quarter, the text's y is across the page and it is drawn
+        // to the left of it: so it goes left of the widest row name, which
+        // can reach past the margin, rather than over it.
         svg.append("text")
             .attr("transform", "rotate(-90)")
             .attr("x", -(margin.top + innerH / 2))
-            .attr("y", 14)
+            .attr("y", Math.min(14, margin.left + (function(){ try { return yAxisG.node().getBBox().x; } catch (e) { return 0; } })() - 6))
             .attr("text-anchor", "middle")
             .attr("font-size", "12px")
             .text(yLabelStr);
@@ -3931,7 +3950,7 @@ XLB
         .attr("class","msl-axis-label")
         .attr("transform","rotate(-90)")
         .attr("x", -innerH / 2)
-        .attr("y", -(margin.left - 14))
+        .attr("y", Math.min(-(margin.left - 14), (function(){ try { return yAxisG.node().getBBox().x; } catch (e) { return 0; } })() - 6))
         .attr("text-anchor","middle")
         .text("$y_label_esc");
 YLB
@@ -3992,7 +4011,7 @@ ANIM
     g.append("g").attr("transform","translate(0,"+innerH+")")
         .call(d3.axisBottom(xScale))
         .selectAll("text").attr("transform","rotate(-45)").style("text-anchor","end");
-    g.append("g").call(d3.axisLeft(yScale).ticks(6));
+    var yAxisG = g.append("g").call(d3.axisLeft(yScale).ticks(6));
 
     $x_label_block
     $y_label_block
@@ -4319,7 +4338,7 @@ XLB
         .attr("class", "sc-axis-label")
         .attr("transform", "rotate(-90)")
         .attr("x", -$inner_h / 2)
-        .attr("y", -($margin_left - 15))
+        .attr("y", Math.min(-($margin_left - 15), (function(){ try { return yAxisG.node().getBBox().x; } catch (e) { return 0; } })() - 6))
         .attr("text-anchor", "middle")
         .text("$y_label_esc");
 YLB
@@ -4400,7 +4419,7 @@ LEG
         .attr("transform", "translate(0," + innerH + ")")
         .call(d3.axisBottom(xScale).ticks(6));
 
-    g.append("g")
+    var yAxisG = g.append("g")
         .call(d3.axisLeft(yScale).ticks(6));
 
     var circles = g.selectAll(".sc-circle")
@@ -5127,14 +5146,14 @@ sub render_combo_snippet
 
     g.append("g").attr("class","cc-x-axis")
         .attr("transform","translate(0,"+innerH+")").call(d3.axisBottom(xScale));
-    g.append("g").attr("class","cc-y-left").call(d3.axisLeft(yLeft).ticks(6));
+    var yAxisG = g.append("g").attr("class","cc-y-left").call(d3.axisLeft(yLeft).ticks(6));
     g.append("g").attr("class","cc-y-right")
         .attr("transform","translate("+innerW+",0)").call(d3.axisRight(yRight).ticks(6));
 
     // Left axis label
     g.append("text").attr("class","cc-axis-label")
         .attr("transform","rotate(-90)")
-        .attr("x",-innerH/2).attr("y",-(margin.left-15))
+        .attr("x",-innerH/2).attr("y",Math.min(-(margin.left-15), (function(){ try { return yAxisG.node().getBBox().x; } catch (e) { return 0; } })() - 6))
         .attr("text-anchor","middle").text(barLabel);
     // Right axis label
     svg.append("text").attr("class","cc-axis-label")
