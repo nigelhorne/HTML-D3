@@ -1,6 +1,6 @@
 Revision history for HTML-D3 - Visualise various charts using D3
 
-0.31
+0.31	Thu Dec 10 10:55:26 AM EST 2026
 	[ Bug Fixes ]
 	- The ellipsis on a shortened name (a treemap tile, a multi-series line
 	  chart's or a scatter chart's legend) and the dash in a histogram's
