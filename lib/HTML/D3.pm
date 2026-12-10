@@ -19,11 +19,11 @@ HTML::D3 - A simple Perl module for generating charts using D3.js.
 
 =head1 VERSION
 
-Version 0.30
+Version 0.31
 
 =cut
 
-our $VERSION = '0.30';
+our $VERSION = '0.31';
 
 # A Content-Security-Policy nonce: base64 or base64url, so it cannot end the
 # attribute it is written into.
@@ -4043,7 +4043,7 @@ ANIM
         row.append("rect").attr("width",11).attr("height",11).attr("fill",color(s.name)).attr("rx",2);
         row.append("text").attr("x",15).attr("y",10)
             .style("font-size","11px").style("fill","#444")
-            .text(s.name.length>14?s.name.slice(0,13)+"…":s.name);
+            .text(s.name.length>14?s.name.slice(0,13)+"\\u2026":s.name);
     });
 
     $anim_block
@@ -4333,7 +4333,7 @@ YLB
         var row = legendG.append("g").attr("transform","translate(0," + (i*18) + ")");
         row.append("rect").attr("width",11).attr("height",11).attr("fill",color(name)).attr("rx",2);
         row.append("text").attr("x",15).attr("y",10).style("font-size","11px").style("fill","#444")
-            .text(name.length>14?name.slice(0,13)+"…":name);
+            .text(name.length>14?name.slice(0,13)+"\\u2026":name);
     });
 LEG
 
@@ -5504,7 +5504,7 @@ LEGEND
                 var text = self2.text();
                 while(self2.node().getComputedTextLength && self2.node().getComputedTextLength() > w && text.length > 1){
                     text = text.slice(0,-1);
-                    self2.text(text + "…");
+                    self2.text(text + "\\u2026");
                 }
             });
 LBLJS
@@ -5947,7 +5947,7 @@ XLB
         .attr("fill","$color_esc")
         .on("mouseover",function(event,d){
             tip.style("display","block")
-               .html("<b>"+d.x0.toFixed(2)+" – "+d.x1.toFixed(2)+"<\\/b><br\/>Count: "+d.length);
+               .html("<b>"+d.x0.toFixed(2)+" \\u2013 "+d.x1.toFixed(2)+"<\\/b><br\/>Count: "+d.length);
         })
         .on("mousemove",function(event){
             tip.style("left",(event.offsetX+12)+"px").style("top",(event.offsetY-28)+"px");

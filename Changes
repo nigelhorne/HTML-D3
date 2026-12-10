@@ -1,5 +1,14 @@
 Revision history for HTML-D3 - Visualise various charts using D3
 
+0.31
+	[ Bug Fixes ]
+	- The ellipsis on a shortened name (a treemap tile, a multi-series line
+	  chart's or a scatter chart's legend) and the dash in a histogram's
+	  tooltip were written as literal characters from a file without
+	  "use utf8", so a page that encoded its output showed three odd
+	  characters in their place.  They are now JavaScript escapes, and
+	  t/ascii-output.t checks that every renderer writes only ASCII
+
 0.30	Thu Nov  5 10:40:00 AM EST 2026
 	[ New Features ]
 	- new() takes nonce: every <script> the object writes, inline or not and
