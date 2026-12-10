@@ -360,11 +360,11 @@ Approximate LCSAJ segments: 467<br>
 </span><span class="">   19: 
 </span><span class="">   20: =head1 VERSION
 </span><span class="">   21: 
-</span><span class="">   22: Version 0.30
+</span><span class="">   22: Version 0.31
 </span><span class="">   23: 
 </span><span class="">   24: =cut
 </span><span class="">   25: 
-</span><span class="">   26: our $VERSION = &#39;0.30&#39;;
+</span><span class="">   26: our $VERSION = &#39;0.31&#39;;
 </span><span class="">   27: 
 </span><span class="">   28: # A Content-Security-Policy nonce: base64 or base64url, so it cannot end the
 </span><span class="">   29: # attribute it is written into.
@@ -4497,7 +4497,7 @@ is( func(VALUE_AT_BOUNDARY), EXPECTED, &#39;Test boundary behaviour&#39; );
 </span><span class=""> 4043:         row.append(&quot;rect&quot;).attr(&quot;width&quot;,11).attr(&quot;height&quot;,11).attr(&quot;fill&quot;,color(s.name)).attr(&quot;rx&quot;,2);
 </span><span class=""> 4044:         row.append(&quot;text&quot;).attr(&quot;x&quot;,15).attr(&quot;y&quot;,10)
 </span><span class=""> 4045:             .style(&quot;font-size&quot;,&quot;11px&quot;).style(&quot;fill&quot;,&quot;#444&quot;)
-</span><span class=""> 4046:             .text(s.name.length&gt;14?s.name.slice(0,13)+&quot;&acirc;&#128;&brvbar;&quot;:s.name);
+</span><span class=""> 4046:             .text(s.name.length&gt;14?s.name.slice(0,13)+&quot;\\u2026&quot;:s.name);
 </span><span class=""> 4047:     });
 </span><span class=""> 4048: 
 </span><span class=""> 4049:     $anim_block
@@ -4787,7 +4787,7 @@ is( func(VALUE_AT_BOUNDARY), EXPECTED, &#39;Test boundary behaviour&#39; );
 </span><span class=""> 4333:         var row = legendG.append(&quot;g&quot;).attr(&quot;transform&quot;,&quot;translate(0,&quot; + (i*18) + &quot;)&quot;);
 </span><span class=""> 4334:         row.append(&quot;rect&quot;).attr(&quot;width&quot;,11).attr(&quot;height&quot;,11).attr(&quot;fill&quot;,color(name)).attr(&quot;rx&quot;,2);
 </span><span class=""> 4335:         row.append(&quot;text&quot;).attr(&quot;x&quot;,15).attr(&quot;y&quot;,10).style(&quot;font-size&quot;,&quot;11px&quot;).style(&quot;fill&quot;,&quot;#444&quot;)
-</span><span class=""> 4336:             .text(name.length&gt;14?name.slice(0,13)+&quot;&acirc;&#128;&brvbar;&quot;:name);
+</span><span class=""> 4336:             .text(name.length&gt;14?name.slice(0,13)+&quot;\\u2026&quot;:name);
 </span><span class=""> 4337:     });
 </span><span class=""> 4338: LEG
 </span><span class=""> 4339: 
@@ -5964,7 +5964,7 @@ is( func(VALUE_AT_BOUNDARY), EXPECTED, &#39;Test boundary behaviour&#39; );
 </span><span class=""> 5504:                 var text = self2.text();
 </span><span class=""> 5505:                 while(self2.node().getComputedTextLength &amp;&amp; self2.node().getComputedTextLength() &gt; w &amp;&amp; text.length &gt; 1){
 </span><span class=""> 5506:                     text = text.slice(0,-1);
-</span><span class=""> 5507:                     self2.text(text + &quot;&acirc;&#128;&brvbar;&quot;);
+</span><span class=""> 5507:                     self2.text(text + &quot;\\u2026&quot;);
 </span><span class=""> 5508:                 }
 </span><span class=""> 5509:             });
 </span><span class=""> 5510: LBLJS
@@ -6465,7 +6465,7 @@ is( func(VALUE_AT_BOUNDARY), EXPECTED, &#39;Test boundary behaviour&#39; );
 </span><span class=""> 5947:         .attr(&quot;fill&quot;,&quot;$color_esc&quot;)
 </span><span class=""> 5948:         .on(&quot;mouseover&quot;,function(event,d){
 </span><span class=""> 5949:             tip.style(&quot;display&quot;,&quot;block&quot;)
-</span><span class=""> 5950:                .html(&quot;&lt;b&gt;&quot;+d.x0.toFixed(2)+&quot; &acirc;&#128;&#147; &quot;+d.x1.toFixed(2)+&quot;&lt;\\/b&gt;&lt;br\/&gt;Count: &quot;+d.length);
+</span><span class=""> 5950:                .html(&quot;&lt;b&gt;&quot;+d.x0.toFixed(2)+&quot; \\u2013 &quot;+d.x1.toFixed(2)+&quot;&lt;\\/b&gt;&lt;br\/&gt;Count: &quot;+d.length);
 </span><span class=""> 5951:         })
 </span><span class=""> 5952:         .on(&quot;mousemove&quot;,function(event){
 </span><span class=""> 5953:             tip.style(&quot;left&quot;,(event.offsetX+12)+&quot;px&quot;).style(&quot;top&quot;,(event.offsetY-28)+&quot;px&quot;);
