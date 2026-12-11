@@ -4,650 +4,650 @@
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956281.60041,
+         "finish" : 1796994319.32954,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "-e",
-         "start" : 1796956255.00829,
-         "version" : "0.33"
+         "start" : 1796994284.3705,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956255.12472,
+         "finish" : 1796994284.51594,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "-e",
-         "start" : 1796956255.12455,
-         "version" : "0.33"
+         "start" : 1796994284.51581,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956255.43106,
+         "finish" : 1796994284.90607,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/00-load.t",
-         "start" : 1796956255.42965,
-         "version" : "0.33"
+         "start" : 1796994284.90467,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956256.01841,
+         "finish" : 1796994285.69215,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/20-new.t",
-         "start" : 1796956255.99258,
-         "version" : "0.33"
+         "start" : 1796994285.6594,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956256.53982,
+         "finish" : 1796994286.38032,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/animated.t",
-         "start" : 1796956256.53961,
-         "version" : "0.33"
+         "start" : 1796994286.38012,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956256.92429,
+         "finish" : 1796994286.9332,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/animated_bar.t",
-         "start" : 1796956256.92423,
-         "version" : "0.33"
+         "start" : 1796994286.93316,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956257.16035,
+         "finish" : 1796994287.22493,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/animated_line.t",
-         "start" : 1796956257.16015,
-         "version" : "0.33"
+         "start" : 1796994287.22477,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956257.65828,
+         "finish" : 1796994287.87563,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/animated_pie.t",
-         "start" : 1796956257.65807,
-         "version" : "0.33"
+         "start" : 1796994287.87543,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956258.25743,
+         "finish" : 1796994288.63434,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/animated_snippet.t",
-         "start" : 1796956258.23554,
-         "version" : "0.33"
+         "start" : 1796994288.60631,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956258.8951,
+         "finish" : 1796994289.49869,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/ascii-output.t",
-         "start" : 1796956258.82179,
-         "version" : "0.33"
+         "start" : 1796994289.40349,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956259.49482,
+         "finish" : 1796994290.29454,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/axis-title.t",
-         "start" : 1796956259.46498,
-         "version" : "0.33"
+         "start" : 1796994290.25947,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956260.00591,
+         "finish" : 1796994290.97032,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/bar.t",
-         "start" : 1796956260.00569,
-         "version" : "0.33"
+         "start" : 1796994290.97012,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956260.43818,
+         "finish" : 1796994291.5505,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/comment-spelling.t",
-         "start" : 1796956260.43789,
-         "version" : "0.33"
+         "start" : 1796994291.5502,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956260.62522,
+         "finish" : 1796994291.78921,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/cover.t",
-         "start" : 1796956260.62492,
-         "version" : "0.33"
+         "start" : 1796994291.78892,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956260.81105,
+         "finish" : 1796994292.02709,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/critic.t",
-         "start" : 1796956260.81075,
-         "version" : "0.33"
+         "start" : 1796994292.02682,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956261.28917,
+         "finish" : 1796994292.706,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/d3-schemes.t",
-         "start" : 1796956261.11919,
-         "version" : "0.33"
+         "start" : 1796994292.41057,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956261.74501,
+         "finish" : 1796994293.31881,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/eof.t",
-         "start" : 1796956261.7447,
-         "version" : "0.33"
+         "start" : 1796994293.31862,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956261.93413,
+         "finish" : 1796994293.54516,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/eol.t",
-         "start" : 1796956261.93382,
-         "version" : "0.33"
+         "start" : 1796994293.54495,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956262.12355,
+         "finish" : 1796994293.77328,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/fixme.t",
-         "start" : 1796956262.12325,
-         "version" : "0.33"
+         "start" : 1796994293.77306,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956262.86442,
+         "finish" : 1796994294.71172,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/function.t",
-         "start" : 1796956262.3622,
-         "version" : "0.33"
+         "start" : 1796994294.07048,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956263.55131,
+         "finish" : 1796994295.6472,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/gv.t",
-         "start" : 1796956263.55103,
-         "version" : "0.33"
+         "start" : 1796994295.64688,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956263.78297,
+         "finish" : 1796994295.93346,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/integration.t",
-         "start" : 1796956263.78263,
-         "version" : "0.33"
+         "start" : 1796994295.93323,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956264.04206,
+         "finish" : 1796994296.25492,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/interactive.t",
-         "start" : 1796956264.04186,
-         "version" : "0.33"
+         "start" : 1796994296.25477,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956264.57221,
+         "finish" : 1796994296.91437,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/legends.t",
-         "start" : 1796956264.572,
-         "version" : "0.33"
+         "start" : 1796994296.91418,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956265.07142,
+         "finish" : 1796994297.56251,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/line.t",
-         "start" : 1796956265.07121,
-         "version" : "0.33"
+         "start" : 1796994297.56231,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956265.50747,
+         "finish" : 1796994298.13724,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/manifest.t",
-         "start" : 1796956265.50717,
-         "version" : "0.33"
+         "start" : 1796994298.13698,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956265.69679,
+         "finish" : 1796994298.37113,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/metrics.t",
-         "start" : 1796956265.69648,
-         "version" : "0.33"
+         "start" : 1796994298.37087,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956265.88698,
+         "finish" : 1796994298.60705,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/modules-used.t",
-         "start" : 1796956265.88666,
-         "version" : "0.33"
+         "start" : 1796994298.60678,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956266.13793,
+         "finish" : 1796994298.91994,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/multiple.t",
-         "start" : 1796956266.13771,
-         "version" : "0.33"
+         "start" : 1796994298.91975,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956266.57084,
+         "finish" : 1796994299.49798,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/no404s.t",
-         "start" : 1796956266.57053,
-         "version" : "0.33"
+         "start" : 1796994299.4977,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956267.00032,
+         "finish" : 1796994300.03228,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/nonce.t",
-         "start" : 1796956266.8747,
-         "version" : "0.33"
+         "start" : 1796994299.87836,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956267.45779,
+         "finish" : 1796994300.64438,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/noplan.t",
-         "start" : 1796956267.45749,
-         "version" : "0.33"
+         "start" : 1796994300.6441,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956268.2662,
+         "finish" : 1796994301.67411,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/page-escaping.t",
-         "start" : 1796956267.6665,
-         "version" : "0.33"
+         "start" : 1796994300.90607,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956268.92359,
+         "finish" : 1796994302.56204,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/palette.t",
-         "start" : 1796956268.77092,
-         "version" : "0.33"
+         "start" : 1796994302.35068,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956269.46602,
+         "finish" : 1796994303.27586,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/pie.t",
-         "start" : 1796956269.46582,
-         "version" : "0.33"
+         "start" : 1796994303.27566,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956269.89822,
+         "finish" : 1796994303.86155,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/pod-cm.t",
-         "start" : 1796956269.89791,
-         "version" : "0.33"
+         "start" : 1796994303.86124,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956270.08628,
+         "finish" : 1796994304.09669,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/pod-coverage.t",
-         "start" : 1796956270.08597,
-         "version" : "0.33"
+         "start" : 1796994304.09641,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956270.27363,
+         "finish" : 1796994304.33063,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/pod-links.t",
-         "start" : 1796956270.27333,
-         "version" : "0.33"
+         "start" : 1796994304.33033,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956270.45936,
+         "finish" : 1796994304.56385,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/pod-snippets.t",
-         "start" : 1796956270.45908,
-         "version" : "0.33"
+         "start" : 1796994304.56357,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956270.64417,
+         "finish" : 1796994304.79958,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/pod-spelling.t",
-         "start" : 1796956270.64388,
-         "version" : "0.33"
+         "start" : 1796994304.79928,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956270.83054,
+         "finish" : 1796994305.03424,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/pod-synopsis.t",
-         "start" : 1796956270.83025,
-         "version" : "0.33"
+         "start" : 1796994305.03397,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956271.01652,
+         "finish" : 1796994305.26427,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/pod.t",
-         "start" : 1796956271.0162,
-         "version" : "0.33"
+         "start" : 1796994305.26409,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956271.41642,
+         "finish" : 1796994305.76909,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/responsive.t",
-         "start" : 1796956271.31894,
-         "version" : "0.33"
+         "start" : 1796994305.63778,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956272.00964,
+         "finish" : 1796994306.56352,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/snippet.t",
-         "start" : 1796956271.98719,
-         "version" : "0.33"
+         "start" : 1796994306.53571,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956272.59395,
+         "finish" : 1796994307.34979,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/snippet_bar.t",
-         "start" : 1796956272.48231,
-         "version" : "0.33"
+         "start" : 1796994307.20928,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956273.19698,
+         "finish" : 1796994308.15571,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/snippet_combo.t",
-         "start" : 1796956273.07665,
-         "version" : "0.33"
+         "start" : 1796994308.0051,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956273.79338,
+         "finish" : 1796994308.97011,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/snippet_heatmap.t",
-         "start" : 1796956273.68361,
-         "version" : "0.33"
+         "start" : 1796994308.83145,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956274.39228,
+         "finish" : 1796994309.75337,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/snippet_histogram.t",
-         "start" : 1796956274.27679,
-         "version" : "0.33"
+         "start" : 1796994309.60898,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956275.00721,
+         "finish" : 1796994310.55999,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/snippet_multi_series_line.t",
-         "start" : 1796956274.88444,
-         "version" : "0.33"
+         "start" : 1796994310.40421,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956275.61043,
+         "finish" : 1796994311.3544,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/snippet_pie.t",
-         "start" : 1796956275.50168,
-         "version" : "0.33"
+         "start" : 1796994311.21598,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956276.19588,
+         "finish" : 1796994312.14194,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/snippet_scatter.t",
-         "start" : 1796956276.08341,
-         "version" : "0.33"
+         "start" : 1796994311.9961,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956276.78662,
+         "finish" : 1796994312.93158,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/snippet_stacked_bar.t",
-         "start" : 1796956276.67462,
-         "version" : "0.33"
+         "start" : 1796994312.78698,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956277.37507,
+         "finish" : 1796994313.72434,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/snippet_table.t",
-         "start" : 1796956277.26857,
-         "version" : "0.33"
+         "start" : 1796994313.58381,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956277.97648,
+         "finish" : 1796994314.51644,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/snippet_treemap.t",
-         "start" : 1796956277.85168,
-         "version" : "0.33"
+         "start" : 1796994314.35516,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956278.60106,
+         "finish" : 1796994315.35097,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/tooltip-escaping.t",
-         "start" : 1796956278.47018,
-         "version" : "0.33"
+         "start" : 1796994315.1802,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956279.11966,
+         "finish" : 1796994316.04937,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/tooltip.t",
-         "start" : 1796956279.11947,
-         "version" : "0.33"
+         "start" : 1796994316.04917,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956279.93659,
+         "finish" : 1796994317.11169,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/unit.t",
-         "start" : 1796956279.59212,
-         "version" : "0.33"
+         "start" : 1796994316.67978,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956280.70435,
+         "finish" : 1796994318.14564,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/x-labels.t",
-         "start" : 1796956280.67091,
-         "version" : "0.33"
+         "start" : 1796994318.10089,
+         "version" : "0.34"
       },
       {
          "OS" : "linux",
          "abstract" : "A simple Perl module for generating charts using D3.js",
          "dir" : "/home/runner/work/HTML-D3/HTML-D3",
-         "finish" : 1796956281.3017,
+         "finish" : 1796994318.92503,
          "name" : "HTML-D3",
          "perl" : "5.40.5",
          "run" : "t/zoomable.t",
-         "start" : 1796956281.27927,
-         "version" : "0.33"
+         "start" : 1796994318.89628,
+         "version" : "0.34"
       }
    ],
    "summary" : {
