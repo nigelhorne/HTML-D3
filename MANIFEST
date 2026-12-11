@@ -68,4 +68,5 @@ t/snippet_treemap.t
 t/tooltip-escaping.t
 t/tooltip.t
 t/unit.t
+t/x-labels.t
 t/zoomable.t

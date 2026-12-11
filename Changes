@@ -1,5 +1,14 @@
 Revision history for HTML-D3 - Visualise various charts using D3
 
+0.33	Thu Dec 10 09:27:32 PM EST 2026
+	[ Bug Fixes ]
+	- The category names along the x axis of a stacked bar or combo chart
+	  were always level, so dates and other long names ran into each
+	  other.  When they do not fit they are now drawn at 45 degrees, with
+	  room made for them below the plot.  t/x-labels.t
+	- A stacked bar chart's segments came out in a new order, so with new
+	  colours, on every run.  They now keep the order the data names them.
+
 0.32	Thu Dec 10 02:59:41 PM EST 2026
 	[ Bug Fixes ]
 	- A y axis title (heatmap, multi-series line, scatter and combo charts)

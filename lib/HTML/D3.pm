@@ -19,11 +19,11 @@ HTML::D3 - A simple Perl module for generating charts using D3.js.
 
 =head1 VERSION
 
-Version 0.32
+Version 0.33
 
 =cut
 
-our $VERSION = '0.32';
+our $VERSION = '0.33';
 
 # A Content-Security-Policy nonce: base64 or base64url, so it cannot end the
 # attribute it is written into.
@@ -4667,6 +4667,11 @@ C<cat_col> (the X-axis grouping), C<seg_col> (the stacking segment), and
 C<val_col> (the numeric measure).  Multiple rows sharing the same
 cat+seg combination are summed.
 
+The segments are stacked, and coloured, in the order the rows first name
+them.  On a vertical chart, when a category name is wider than its bar's
+band the names are drawn at 45 degrees, and the plot gives up as much room
+below it as they need (it keeps at least 40% of the height).
+
 Accepted C<\%opts> keys:
 
 =over 4
@@ -4770,17 +4775,19 @@ sub render_stacked_bar_snippet
 	die "sort must be 'value' or 'label'"
 		if defined($sort_by) && $sort_by ne 'value' && $sort_by ne 'label';
 
-	my (%cats_seen, %segs_seen, %pivot, @cat_order);
+	my (%cats_seen, %segs_seen, %pivot, @cat_order, @seg_order);
 	for my $row (@$data) {
 		die 'Each data point must be a hash reference' unless ref($row) eq 'HASH';
 		die "Value must be numeric" unless looks_like_number($row->{$val_col} // 'x');
 		my ($cat, $seg, $val) = ($row->{$cat_col} // '', $row->{$seg_col} // '', $row->{$val_col} + 0);
 		push @cat_order, $cat unless $cats_seen{$cat}++;
-		$segs_seen{$seg} = 1;
+		push @seg_order, $seg unless $segs_seen{$seg}++;
 		$pivot{$cat}{$seg} = ($pivot{$cat}{$seg} // 0) + $val;
 	}
 
-	my @segs = keys %segs_seen;
+	# In the order the data first names them: keys() would give a new order,
+	# so new colours, on every run.
+	my @segs = @seg_order;
 	my @cats = @cat_order;
 
 	if (defined $sort_by && $sort_by eq 'label') {
@@ -4824,6 +4831,10 @@ sub render_stacked_bar_snippet
 	my $inner_h       = $height - $margin_top  - $margin_bottom;
 	my $legend_x      = $margin_left + $inner_w + 12;
 
+	my $x_fit_js = $is_v
+		? _x_label_fit_js($svg_id, 'data.map(function(d){return d.cat;})', 0.2, (length($x_label) ? 1 : 0), $height)
+		: "    var rotateX = false;\n";
+
 	my $x_label_block = $x_label ? <<"XLB" : '';
     g.append("text")
         .attr("class","sb-axis-label")
@@ -4844,8 +4855,9 @@ XLB
         .nice().range([innerH, 0]);
 SCALES
 		$axes_js = <<'AXES';
-    g.append("g").attr("class","sb-x-axis")
+    var xAxisG = g.append("g").attr("class","sb-x-axis")
         .attr("transform","translate(0,"+innerH+")").call(d3.axisBottom(xScale));
+    if (rotateX) xAxisG.selectAll("text").attr("transform","rotate(-45)").style("text-anchor","end");
     g.append("g").attr("class","sb-y-axis").call(d3.axisLeft(yScale).ticks(6));
 AXES
 		$rect_attrs_js = <<'RECTS';
@@ -4904,7 +4916,7 @@ RECTS
     var tip = d3.select("#$tip_id");
     var stackFn = d3.stack().order(d3.stackOrderNone).offset(d3.stackOffsetNone);
     var stackedData = stackFn.keys(segs)(data);
-    $scales_js
+$x_fit_js    $scales_js
     $axes_js
     $x_label_block
     function redraw(){
@@ -4951,6 +4963,42 @@ HTML
 	return { svg_id => $svg_id, html => $html };
 }
 
+# _x_label_fit_js($svg_id, $domain_js, $padding, $has_title, $height) -> JS
+#
+# Category names along a band axis that are wider than their band run into
+# each other.  A probe axis measures the widest; when one does not fit, the
+# names are drawn at 45 degrees (rotateX), and the bottom margin is widened by
+# taking from the plot, which keeps at least 40% of the height, so they and the
+# axis title stay inside the chart.  In a hidden SVG nothing measures, and the
+# names stay level as before.
+sub _x_label_fit_js
+{
+	my ($svg_id, $domain_js, $padding, $has_title, $height) = @_;
+
+	my $title_room = $has_title ? 22 : 0;
+	return <<"JS";
+    var rotateX = false;
+    (function() {
+        var dom = $domain_js;
+        var probe = d3.select("#$svg_id").append("g")
+            .call(d3.axisBottom(d3.scaleBand().domain(dom).range([0, innerW]).padding($padding)));
+        var widest = 0;
+        probe.selectAll("text").each(function() {
+            try { widest = Math.max(widest, this.getComputedTextLength()); } catch (e) { }
+        });
+        probe.remove();
+        var step = dom.length ? innerW / dom.length : innerW;
+        if (widest + 4 <= step) return;
+        rotateX = true;
+        var want  = Math.ceil(widest * Math.SQRT1_2) + 20 + $title_room;
+        var spare = Math.max(0, innerH - 0.4 * $height);
+        var grow  = Math.min(Math.max(0, want - margin.bottom), spare);
+        margin.bottom += grow;
+        innerH        -= grow;
+    })();
+JS
+}
+
 =head2 render_combo_snippet
 
     my $result = $chart->render_combo_snippet(\@rows, \%opts);
@@ -4958,7 +5006,8 @@ HTML
 Generates an embeddable combo chart: bars for one measure on the left Y
 axis, a line for another measure on the right Y axis, sharing the same
 X (category) axis.
-
+  When a category name is wider than its band the names are
+drawn at 45 degrees, with room made for them below the plot.
 Each element of C<\@rows> is a hashref with at least three keys named by
 C<opts>: C<x_col> (X-axis label), C<bar_col> (bar measure), and
 C<line_col> (line measure).
@@ -5133,7 +5182,7 @@ sub render_combo_snippet
     var svg = d3.select("#$svg_id");
     var g = svg.append("g").attr("transform","translate("+margin.left+","+margin.top+")");
     var tip = d3.select("#$tip_id");
-
+@{[ _x_label_fit_js($svg_id, 'data.map(function(d){return d.x;})', 0.25, 1, $height) ]}
     var xScale = d3.scaleBand()
         .domain(data.map(function(d){return d.x;}))
         .range([0, innerW]).padding(0.25);
@@ -5144,8 +5193,9 @@ sub render_combo_snippet
         .domain([d3.min(data,function(d){return d.line;}), d3.max(data,function(d){return d.line;})])
         .nice().range([innerH, 0]);
 
-    g.append("g").attr("class","cc-x-axis")
+    var xAxisG = g.append("g").attr("class","cc-x-axis")
         .attr("transform","translate(0,"+innerH+")").call(d3.axisBottom(xScale));
+    if (rotateX) xAxisG.selectAll("text").attr("transform","rotate(-45)").style("text-anchor","end");
     var yAxisG = g.append("g").attr("class","cc-y-left").call(d3.axisLeft(yLeft).ticks(6));
     g.append("g").attr("class","cc-y-right")
         .attr("transform","translate("+innerW+",0)").call(d3.axisRight(yRight).ticks(6));
