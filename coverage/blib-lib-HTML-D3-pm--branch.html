@@ -20,7 +20,7 @@ https://pjcj.net
 <h1>Branch Coverage</h1>
 <table>
 <tr><td class="h" align="right">File:</td><td align="left">blib/lib/HTML/D3.pm</td></tr>
-<tr><td class="h" align="right">Coverage:</td><td align="left" class="c2">95.7%</td></tr>
+<tr><td class="h" align="right">Coverage:</td><td align="left" class="c2">95.8%</td></tr>
 </table>
 <div><br/></div>
 <table>
@@ -180,84 +180,88 @@ https://pjcj.net
 <tr><td class="h"><a id="L4584">4584</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$sortable ? :</td></tr>
 <tr><td class="h"><a id="L4585">4585</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$sortable ? :</td></tr>
 <tr><td class="h"><a id="L4597">4597</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$sortable ? :</td></tr>
-<tr><td class="h"><a id="L4749">4749</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $raw-&gt;{&#39;data&#39;} eq &quot;ARRAY&quot;</td></tr>
-<tr><td class="h"><a id="L4768">4768</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless $orient eq &quot;v&quot; or $orient eq &quot;h&quot;</td></tr>
-<tr><td class="h"><a id="L4770">4770</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if defined $sort_by and $sort_by ne &quot;value&quot; and $sort_by ne &quot;label&quot;</td></tr>
-<tr><td class="h"><a id="L4775">4775</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $row eq &quot;HASH&quot;</td></tr>
-<tr><td class="h"><a id="L4776">4776</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless &amp;looks_like_number(scalar($row-&gt;{$val_col} // &quot;x&quot;))</td></tr>
-<tr><td class="h"><a id="L4778">4778</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless $cats_seen{$cat}++</td></tr>
-<tr><td class="h"><a id="L4786">4786</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (defined $sort_by and $sort_by eq &#39;label&#39;) { }</td></tr>
+<tr><td class="h"><a id="L4754">4754</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $raw-&gt;{&#39;data&#39;} eq &quot;ARRAY&quot;</td></tr>
+<tr><td class="h"><a id="L4773">4773</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless $orient eq &quot;v&quot; or $orient eq &quot;h&quot;</td></tr>
+<tr><td class="h"><a id="L4775">4775</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if defined $sort_by and $sort_by ne &quot;value&quot; and $sort_by ne &quot;label&quot;</td></tr>
+<tr><td class="h"><a id="L4780">4780</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $row eq &quot;HASH&quot;</td></tr>
+<tr><td class="h"><a id="L4781">4781</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless &amp;looks_like_number(scalar($row-&gt;{$val_col} // &quot;x&quot;))</td></tr>
+<tr><td class="h"><a id="L4783">4783</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless $cats_seen{$cat}++</td></tr>
+<tr><td class="h"><a id="L4784">4784</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless $segs_seen{$seg}++</td></tr>
+<tr><td class="h"><a id="L4793">4793</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (defined $sort_by and $sort_by eq &#39;label&#39;) { }</td></tr>
 <tr><td class="h"></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">elsif (defined $sort_by and $sort_by eq &#39;value&#39;) { }</td></tr>
-<tr><td class="h"><a id="L4815">4815</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$opts-&gt;{&#39;responsive&#39;} // $self-&gt;{&#39;responsive&#39;} ? :</td></tr>
-<tr><td class="h"><a id="L4818">4818</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$orient eq &#39;v&#39; ? :</td></tr>
-<tr><td class="h"><a id="L4821">4821</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$x_label ? :</td></tr>
+<tr><td class="h"><a id="L4822">4822</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$opts-&gt;{&#39;responsive&#39;} // $self-&gt;{&#39;responsive&#39;} ? :</td></tr>
+<tr><td class="h"><a id="L4825">4825</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$orient eq &#39;v&#39; ? :</td></tr>
+<tr><td class="h"><a id="L4828">4828</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$x_label ? :</td></tr>
 <tr><td class="h"></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$is_v ? :</td></tr>
-<tr><td class="h"><a id="L4822">4822</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$is_v ? :</td></tr>
-<tr><td class="h"><a id="L4827">4827</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$x_label ? :</td></tr>
-<tr><td class="h"><a id="L4837">4837</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ($is_v) { }</td></tr>
-<tr><td class="h"><a id="L5049">5049</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $raw-&gt;{&#39;data&#39;} eq &quot;ARRAY&quot;</td></tr>
-<tr><td class="h"><a id="L5069">5069</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $scheme &amp;&amp; !ref($scheme) &amp;&amp; exists $CATEGORICAL_SCHEMES{$scheme} ? :</td></tr>
-<tr><td class="h"><a id="L5076">5076</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $row eq &quot;HASH&quot;</td></tr>
-<tr><td class="h"><a id="L5077">5077</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless &amp;looks_like_number(scalar($row-&gt;{$bar_col} // &quot;x&quot;))</td></tr>
-<tr><td class="h"><a id="L5078">5078</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless &amp;looks_like_number(scalar($row-&gt;{$line_col} // &quot;x&quot;))</td></tr>
-<tr><td class="h"><a id="L5082">5082</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">defined $row-&gt;{$x_col} ? :</td></tr>
-<tr><td class="h"><a id="L5100">5100</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$opts-&gt;{&#39;responsive&#39;} // $self-&gt;{&#39;responsive&#39;} ? :</td></tr>
-<tr><td class="h"><a id="L5344">5344</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">@_ ? :</td></tr>
-<tr><td class="h"><a id="L5347">5347</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (ref $first eq &#39;HASH&#39; and @_ == 1) { }</td></tr>
-<tr><td class="h"><a id="L5353">5353</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $raw-&gt;{&#39;data&#39;} eq &quot;ARRAY&quot; or ref $raw-&gt;{&#39;data&#39;} eq &quot;HASH&quot;</td></tr>
-<tr><td class="h"><a id="L5364">5364</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$opts-&gt;{&#39;label&#39;} ? :</td></tr>
+<tr><td class="h"><a id="L4829">4829</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$is_v ? :</td></tr>
+<tr><td class="h"><a id="L4834">4834</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">length $x_label ? :</td></tr>
+<tr><td class="h"></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$is_v ? :</td></tr>
+<tr><td class="h"><a id="L4838">4838</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$x_label ? :</td></tr>
+<tr><td class="h"><a id="L4848">4848</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ($is_v) { }</td></tr>
+<tr><td class="h"><a id="L4978">4978</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$has_title ? :</td></tr>
+<tr><td class="h"><a id="L5098">5098</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $raw-&gt;{&#39;data&#39;} eq &quot;ARRAY&quot;</td></tr>
+<tr><td class="h"><a id="L5118">5118</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $scheme &amp;&amp; !ref($scheme) &amp;&amp; exists $CATEGORICAL_SCHEMES{$scheme} ? :</td></tr>
+<tr><td class="h"><a id="L5125">5125</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $row eq &quot;HASH&quot;</td></tr>
+<tr><td class="h"><a id="L5126">5126</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless &amp;looks_like_number(scalar($row-&gt;{$bar_col} // &quot;x&quot;))</td></tr>
+<tr><td class="h"><a id="L5127">5127</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless &amp;looks_like_number(scalar($row-&gt;{$line_col} // &quot;x&quot;))</td></tr>
+<tr><td class="h"><a id="L5131">5131</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">defined $row-&gt;{$x_col} ? :</td></tr>
+<tr><td class="h"><a id="L5149">5149</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$opts-&gt;{&#39;responsive&#39;} // $self-&gt;{&#39;responsive&#39;} ? :</td></tr>
+<tr><td class="h"><a id="L5394">5394</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">@_ ? :</td></tr>
+<tr><td class="h"><a id="L5397">5397</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (ref $first eq &#39;HASH&#39; and @_ == 1) { }</td></tr>
+<tr><td class="h"><a id="L5403">5403</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $raw-&gt;{&#39;data&#39;} eq &quot;ARRAY&quot; or ref $raw-&gt;{&#39;data&#39;} eq &quot;HASH&quot;</td></tr>
+<tr><td class="h"><a id="L5414">5414</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$opts-&gt;{&#39;label&#39;} ? :</td></tr>
 <tr><td class="h"></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">exists $opts-&gt;{&#39;label&#39;} ? :</td></tr>
-<tr><td class="h"><a id="L5377">5377</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $node-&gt;{&#39;color_value&#39;}</td></tr>
-<tr><td class="h"><a id="L5379">5379</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless &amp;looks_like_number($node-&gt;{&#39;color_value&#39;}) and not $node-&gt;{&#39;color_value&#39;} =~ /\A\s*[-+]?(?:nan|inf)/i</td></tr>
-<tr><td class="h"><a id="L5384">5384</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (ref $data eq &#39;ARRAY&#39;) { }</td></tr>
-<tr><td class="h"><a id="L5386">5386</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $row eq &quot;HASH&quot;</td></tr>
-<tr><td class="h"><a id="L5387">5387</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless exists $row-&gt;{&#39;path&#39;}</td></tr>
-<tr><td class="h"><a id="L5389">5389</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless &amp;looks_like_number(scalar($row-&gt;{&#39;value&#39;} // &quot;x&quot;))</td></tr>
-<tr><td class="h"><a id="L5394">5394</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $_-&gt;{&#39;color_value&#39;} ? :</td></tr>
-<tr><td class="h"><a id="L5426">5426</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless ref $node eq &quot;HASH&quot;</td></tr>
-<tr><td class="h"><a id="L5428">5428</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ref $node-&gt;{&#39;children&#39;} eq &quot;ARRAY&quot;</td></tr>
-<tr><td class="h"><a id="L5443">5443</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$opts-&gt;{&#39;responsive&#39;} // $self-&gt;{&#39;responsive&#39;} ? :</td></tr>
-<tr><td class="h"><a id="L5454">5454</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ($by_value)</td></tr>
-<tr><td class="h"><a id="L5457">5457</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless exists $SEQUENTIAL_SCHEMES{$color_scheme}</td></tr>
-<tr><td class="h"><a id="L5505">5505</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$by_value ? :</td></tr>
-<tr><td class="h"><a id="L5508">5508</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$label ? :</td></tr>
-<tr><td class="h"><a id="L5568">5568</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$cv_tip_js ? :</td></tr>
-<tr><td class="h"><a id="L5699">5699</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless @$bins</td></tr>
-<tr><td class="h"><a id="L5703">5703</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $b eq &quot;HASH&quot;</td></tr>
-<tr><td class="h"><a id="L5706">5706</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $b-&gt;{&#39;count&#39;} and &amp;looks_like_number($b-&gt;{&#39;count&#39;})</td></tr>
-<tr><td class="h"><a id="L5707">5707</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless $b-&gt;{&#39;count&#39;} + 0 &gt;= 0</td></tr>
-<tr><td class="h"><a id="L5709">5709</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $b-&gt;{&#39;lo&#39;} &amp;&amp; &amp;looks_like_number($b-&gt;{&#39;lo&#39;}) ? :</td></tr>
-<tr><td class="h"><a id="L5710">5710</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $b-&gt;{&#39;hi&#39;} &amp;&amp; &amp;looks_like_number($b-&gt;{&#39;hi&#39;}) ? :</td></tr>
-<tr><td class="h"><a id="L5713">5713</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless (defined $label and length $label)</td></tr>
-<tr><td class="h"><a id="L5714">5714</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $lo and defined $hi</td></tr>
-<tr><td class="h"><a id="L5730">5730</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$opts-&gt;{&#39;responsive&#39;} // $self-&gt;{&#39;responsive&#39;} ? :</td></tr>
-<tr><td class="h"><a id="L5733">5733</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$x_label ? :</td></tr>
-<tr><td class="h"><a id="L5749">5749</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$x_label ? :</td></tr>
-<tr><td class="h"><a id="L5755">5755</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (defined $colour) { }</td></tr>
+<tr><td class="h"><a id="L5427">5427</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $node-&gt;{&#39;color_value&#39;}</td></tr>
+<tr><td class="h"><a id="L5429">5429</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless &amp;looks_like_number($node-&gt;{&#39;color_value&#39;}) and not $node-&gt;{&#39;color_value&#39;} =~ /\A\s*[-+]?(?:nan|inf)/i</td></tr>
+<tr><td class="h"><a id="L5434">5434</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (ref $data eq &#39;ARRAY&#39;) { }</td></tr>
+<tr><td class="h"><a id="L5436">5436</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $row eq &quot;HASH&quot;</td></tr>
+<tr><td class="h"><a id="L5437">5437</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless exists $row-&gt;{&#39;path&#39;}</td></tr>
+<tr><td class="h"><a id="L5439">5439</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless &amp;looks_like_number(scalar($row-&gt;{&#39;value&#39;} // &quot;x&quot;))</td></tr>
+<tr><td class="h"><a id="L5444">5444</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $_-&gt;{&#39;color_value&#39;} ? :</td></tr>
+<tr><td class="h"><a id="L5476">5476</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless ref $node eq &quot;HASH&quot;</td></tr>
+<tr><td class="h"><a id="L5478">5478</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ref $node-&gt;{&#39;children&#39;} eq &quot;ARRAY&quot;</td></tr>
+<tr><td class="h"><a id="L5493">5493</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$opts-&gt;{&#39;responsive&#39;} // $self-&gt;{&#39;responsive&#39;} ? :</td></tr>
+<tr><td class="h"><a id="L5504">5504</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ($by_value)</td></tr>
+<tr><td class="h"><a id="L5507">5507</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless exists $SEQUENTIAL_SCHEMES{$color_scheme}</td></tr>
+<tr><td class="h"><a id="L5555">5555</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$by_value ? :</td></tr>
+<tr><td class="h"><a id="L5558">5558</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$label ? :</td></tr>
+<tr><td class="h"><a id="L5618">5618</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$cv_tip_js ? :</td></tr>
+<tr><td class="h"><a id="L5749">5749</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless @$bins</td></tr>
+<tr><td class="h"><a id="L5753">5753</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $b eq &quot;HASH&quot;</td></tr>
+<tr><td class="h"><a id="L5756">5756</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $b-&gt;{&#39;count&#39;} and &amp;looks_like_number($b-&gt;{&#39;count&#39;})</td></tr>
+<tr><td class="h"><a id="L5757">5757</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless $b-&gt;{&#39;count&#39;} + 0 &gt;= 0</td></tr>
+<tr><td class="h"><a id="L5759">5759</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $b-&gt;{&#39;lo&#39;} &amp;&amp; &amp;looks_like_number($b-&gt;{&#39;lo&#39;}) ? :</td></tr>
+<tr><td class="h"><a id="L5760">5760</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $b-&gt;{&#39;hi&#39;} &amp;&amp; &amp;looks_like_number($b-&gt;{&#39;hi&#39;}) ? :</td></tr>
+<tr><td class="h"><a id="L5763">5763</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless (defined $label and length $label)</td></tr>
+<tr><td class="h"><a id="L5764">5764</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $lo and defined $hi</td></tr>
+<tr><td class="h"><a id="L5780">5780</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$opts-&gt;{&#39;responsive&#39;} // $self-&gt;{&#39;responsive&#39;} ? :</td></tr>
+<tr><td class="h"><a id="L5783">5783</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$x_label ? :</td></tr>
+<tr><td class="h"><a id="L5799">5799</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$x_label ? :</td></tr>
+<tr><td class="h"><a id="L5805">5805</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (defined $colour) { }</td></tr>
 <tr><td class="h"></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">elsif (defined $opts-&gt;{&#39;scheme&#39;}) { }</td></tr>
-<tr><td class="h"><a id="L5763">5763</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$x_label ? :</td></tr>
-<tr><td class="h"><a id="L5857">5857</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $raw-&gt;{&#39;data&#39;} eq &quot;ARRAY&quot;</td></tr>
-<tr><td class="h"><a id="L5867">5867</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ($opts-&gt;{&#39;binned&#39;})</td></tr>
-<tr><td class="h"><a id="L5871">5871</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">exists $opts-&gt;{&#39;bins&#39;} ? :</td></tr>
-<tr><td class="h"><a id="L5872">5872</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (defined $bins_opt)</td></tr>
-<tr><td class="h"><a id="L5873">5873</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless &amp;looks_like_number($bins_opt) and $bins_opt == int $bins_opt and $bins_opt &gt;= 1</td></tr>
-<tr><td class="h"><a id="L5879">5879</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless &amp;looks_like_number(scalar($v // &quot;x&quot;))</td></tr>
-<tr><td class="h"><a id="L5898">5898</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$opts-&gt;{&#39;responsive&#39;} // $self-&gt;{&#39;responsive&#39;} ? :</td></tr>
-<tr><td class="h"><a id="L5903">5903</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$x_label ? :</td></tr>
-<tr><td class="h"><a id="L5908">5908</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $bins_opt ? :</td></tr>
-<tr><td class="h"><a id="L5912">5912</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$x_label ? :</td></tr>
-<tr><td class="h"><a id="L5988">5988</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $scheme ? :</td></tr>
+<tr><td class="h"><a id="L5813">5813</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$x_label ? :</td></tr>
+<tr><td class="h"><a id="L5907">5907</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ref $raw-&gt;{&#39;data&#39;} eq &quot;ARRAY&quot;</td></tr>
+<tr><td class="h"><a id="L5917">5917</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ($opts-&gt;{&#39;binned&#39;})</td></tr>
+<tr><td class="h"><a id="L5921">5921</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">exists $opts-&gt;{&#39;bins&#39;} ? :</td></tr>
+<tr><td class="h"><a id="L5922">5922</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (defined $bins_opt)</td></tr>
+<tr><td class="h"><a id="L5923">5923</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless &amp;looks_like_number($bins_opt) and $bins_opt == int $bins_opt and $bins_opt &gt;= 1</td></tr>
+<tr><td class="h"><a id="L5929">5929</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless &amp;looks_like_number(scalar($v // &quot;x&quot;))</td></tr>
+<tr><td class="h"><a id="L5948">5948</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$opts-&gt;{&#39;responsive&#39;} // $self-&gt;{&#39;responsive&#39;} ? :</td></tr>
+<tr><td class="h"><a id="L5953">5953</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$x_label ? :</td></tr>
+<tr><td class="h"><a id="L5958">5958</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $bins_opt ? :</td></tr>
+<tr><td class="h"><a id="L5962">5962</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$x_label ? :</td></tr>
+<tr><td class="h"><a id="L6038">6038</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $scheme ? :</td></tr>
 <tr><td class="h"></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $scheme and exists $CATEGORICAL_SCHEMES{$scheme}</td></tr>
-<tr><td class="h"><a id="L6016">6016</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">exists $CATEGORICAL_SCHEMES{$scheme} ? :</td></tr>
-<tr><td class="h"><a id="L6030">6030</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $scheme &amp;&amp; exists $CATEGORICAL_SCHEMES{$scheme} ? :</td></tr>
-<tr><td class="h"><a id="L6043">6043</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $id</td></tr>
-<tr><td class="h"><a id="L6044">6044</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$id =~ /\A[A-Za-z_][A-Za-z0-9_-]*\z/ ? :</td></tr>
-<tr><td class="h"><a id="L6097">6097</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $colour</td></tr>
-<tr><td class="h"><a id="L6098">6098</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$colour =~ m[\A[#0-9A-Za-z_ (),.%/-]+\z] ? :</td></tr>
-<tr><td class="h"><a id="L6107">6107</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $self-&gt;{&#39;nonce&#39;} ? :</td></tr>
-<tr><td class="h"><a id="L6169">6169</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">defined $override ? :</td></tr>
-<tr><td class="h"><a id="L6170">6170</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$responsive ? :</td></tr>
-<tr><td class="h"><a id="L6184">6184</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">$opts-&gt;{&#39;responsive&#39;} // $self-&gt;{&#39;responsive&#39;} ? :</td></tr>
+<tr><td class="h"><a id="L6066">6066</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">exists $CATEGORICAL_SCHEMES{$scheme} ? :</td></tr>
+<tr><td class="h"><a id="L6080">6080</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $scheme &amp;&amp; exists $CATEGORICAL_SCHEMES{$scheme} ? :</td></tr>
+<tr><td class="h"><a id="L6093">6093</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $id</td></tr>
+<tr><td class="h"><a id="L6094">6094</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$id =~ /\A[A-Za-z_][A-Za-z0-9_-]*\z/ ? :</td></tr>
+<tr><td class="h"><a id="L6147">6147</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $colour</td></tr>
+<tr><td class="h"><a id="L6148">6148</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$colour =~ m[\A[#0-9A-Za-z_ (),.%/-]+\z] ? :</td></tr>
+<tr><td class="h"><a id="L6157">6157</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">defined $self-&gt;{&#39;nonce&#39;} ? :</td></tr>
+<tr><td class="h"><a id="L6219">6219</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">defined $override ? :</td></tr>
+<tr><td class="h"><a id="L6220">6220</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$responsive ? :</td></tr>
+<tr><td class="h"><a id="L6234">6234</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">$opts-&gt;{&#39;responsive&#39;} // $self-&gt;{&#39;responsive&#39;} ? :</td></tr>
 </table>
 </body>
 </html>
