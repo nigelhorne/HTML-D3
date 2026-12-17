@@ -275,6 +275,33 @@ C<categorical_schemes()>, rather than quietly returning the default scheme's
 colours, so that a misspelt scheme is found where it is asked for.
 The arrayref returned is a copy: pushing onto it does not change the palette.
 
+=head3 API SPECIFICATION
+
+=head4 Input
+
+    {
+        scheme => {
+            type     => 'string',
+            memberof => [ 'category10', 'paired', 'set2', 'set3', 'tableau10' ],
+        },
+    }
+
+=head4 Output
+
+    { type => 'arrayref' }
+
+=cut
+
+sub palette
+{
+	my $self = shift;
+	my $params = Params::Validate::Strict::validate_strict({
+		args   => Params::Get::get_params('scheme', \@_) // {},
+		schema => { scheme => { type => 'string' } },
+	});
+	return [ @{_categorical_scheme($params->{scheme})->{colours}} ];
+}
+
 =head2 colour_at
 
     my $fill = HTML::D3->colour_at('tableau10', $index);
@@ -290,17 +317,23 @@ The British spelling matches the C<colour_by_series> option.
 Dies with C<Unknown scheme: E<lt>nameE<gt>> for an unknown scheme, and with
 C<Colour index must be a non-negative integer> for an index that is not one.
 
-=cut
+=head3 API SPECIFICATION
 
-sub palette
-{
-	my $self = shift;
-	my $params = Params::Validate::Strict::validate_strict({
-		args   => Params::Get::get_params('scheme', \@_) // {},
-		schema => { scheme => { type => 'string' } },
-	});
-	return [ @{_categorical_scheme($params->{scheme})->{colours}} ];
-}
+=head4 Input
+
+    {
+        scheme => {
+            type     => 'string',
+            memberof => [ 'category10', 'paired', 'set2', 'set3', 'tableau10' ],
+        },
+        index => { type => 'integer', min => 0 },
+    }
+
+=head4 Output
+
+    { type => 'string' }
+
+=cut
 
 sub colour_at
 {
@@ -2577,6 +2610,8 @@ None.  The method is read-only.
 
 =head3 API SPECIFICATION
 
+=head4 Input
+
     {
         data => { type => 'arrayref' },
         opts => {
@@ -2588,6 +2623,12 @@ None.  The method is read-only.
             },
         },
     }
+
+    Each element of C<$data> is C<[ Str, Num ]>, or C<[ Str, Num, HashRef ]>.
+
+=head4 Output
+
+    { type => 'hashref' }   # svg_id and html, both strings
 
 =cut
 
@@ -3860,7 +3901,25 @@ C<auto>, C<data> or C<sort>.
 =head4 Input
 
     {
-        data => { type => 'arrayref' },
+        series_data => {
+            type   => 'arrayref',
+            schema => {
+                type   => 'hashref',
+                schema => {
+                    name => { type => 'string' },
+                    data => {
+                        type   => 'arrayref',
+                        schema => {
+                            type   => 'hashref',
+                            schema => {
+                                label => { type => 'string' },
+                                value => { type => 'number' },
+                            },
+                        },
+                    },
+                },
+            },
+        },
         opts => {
             type     => 'hashref',
             optional => 1,
@@ -4199,6 +4258,8 @@ A hash reference with C<svg_id> (string) and C<html> (Perl character string).
 
 =head3 API SPECIFICATION
 
+=head4 Input
+
     {
         data => { type => 'arrayref' },
         opts => {
@@ -4220,6 +4281,13 @@ A hash reference with C<svg_id> (string) and C<html> (Perl character string).
             },
         },
     }
+
+    Each element of C<$data> is C<[ Num, Num ]>; a third and a fourth element,
+    both hashrefs, are optional.
+
+=head4 Output
+
+    { type => 'hashref' }   # svg_id and html, both strings
 
 =cut
 
@@ -4551,8 +4619,10 @@ table rather than an SVG chart.
 
 =head3 API SPECIFICATION
 
+=head4 Input
+
     {
-        data => { type => 'arrayref' },
+        data => { type => 'arrayref', min => 1, schema => { type => 'arrayref' } },
         opts => {
             type     => 'hashref',
             optional => 1,
@@ -4563,6 +4633,12 @@ table rather than an SVG chart.
             },
         },
     }
+
+    The first row is the header; every row has the same number of cells.
+
+=head4 Output
+
+    { type => 'hashref' }   # table_id and html, both strings
 
 =cut
 
@@ -4755,7 +4831,17 @@ Returns C<{ svg_id =E<gt> 'stacked_bar', html =E<gt> Str }>.
 =head4 Input
 
     {
-        data => { type => 'arrayref' },
+        data => {
+            type   => 'arrayref',
+            schema => {
+                type   => 'hashref',
+                schema => {
+                    cat => { type => 'string' },
+                    seg => { type => 'string' },
+                    val => { type => 'number' },
+                },
+            },
+        },
         opts => {
             type     => 'hashref',
             optional => 1,
@@ -4772,6 +4858,9 @@ Returns C<{ svg_id =E<gt> 'stacked_bar', html =E<gt> Str }>.
             },
         },
     }
+
+    The row keys shown are the defaults of C<cat_col>, C<seg_col> and
+    C<val_col>.
 
 =head4 Output
 
@@ -5098,7 +5187,17 @@ Returns C<{ svg_id =E<gt> 'combo_chart', html =E<gt> Str }>.
 =head4 Input
 
     {
-        data => { type => 'arrayref' },
+        data => {
+            type   => 'arrayref',
+            schema => {
+                type   => 'hashref',
+                schema => {
+                    x        => { type => 'string' },
+                    bar_val  => { type => 'number' },
+                    line_val => { type => 'number' },
+                },
+            },
+        },
         opts => {
             type     => 'hashref',
             optional => 1,
@@ -5116,6 +5215,9 @@ Returns C<{ svg_id =E<gt> 'combo_chart', html =E<gt> Str }>.
             },
         },
     }
+
+    The row keys shown are the defaults of C<x_col>, C<bar_col> and
+    C<line_col>.
 
 =head4 Output
 
@@ -5398,7 +5500,16 @@ C<color_value> and C<color_scheme> is not one of the sequential schemes.
 =head4 Input
 
     {
-        data => { type => 'arrayref | hashref' },
+        data => {
+            type   => 'arrayref | hashref',
+            schema => {
+                type   => 'hashref',
+                schema => {
+                    path  => { type => 'string' },
+                    value => { type => 'number' },
+                },
+            },
+        },
         opts => {
             type     => 'hashref',
             optional => 1,
@@ -5413,6 +5524,10 @@ C<color_value> and C<color_scheme> is not one of the sequential schemes.
             },
         },
     }
+
+    The C<schema> is that of a flat-path row; a hashref is a nested tree.
+    A row or node may also have a C<color_value>, a number other than C<Inf>
+    or C<NaN>.
 
 =head4 Output
 
@@ -5747,7 +5862,7 @@ when a pre-binned entry has neither a C<label> nor a numeric C<lo>/C<hi> pair.
 =head4 Input
 
     {
-        data => { type => 'arrayref' },
+        data => { type => 'arrayref', schema => { type => 'number' } },
         opts => {
             type     => 'hashref',
             optional => 1,
@@ -5762,6 +5877,8 @@ when a pre-binned entry has neither a C<label> nor a numeric C<lo>/C<hi> pair.
             },
         },
     }
+
+    With C<binned> set, each element is a hashref as described above.
 
 =head4 Output
 
