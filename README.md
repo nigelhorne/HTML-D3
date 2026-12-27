@@ -4,7 +4,7 @@ HTML::D3 - A simple Perl module for generating charts using D3.js.
 
 ## Version
 
-Version 0.34
+Version 0.35
 
 ## Synopsis
 
@@ -1112,6 +1112,18 @@ reference with a `name` (string) and a `data` array reference of
     scheme (for example `'category10'`, `'set2'`, `'set3'`, `'paired'`).
     `categorical_schemes()` lists the names, and `palette()` hands a Perl caller
     the colours of one.
+    - `x_domain` (arrayref of labels, optional) - the X axis, in this order.
+    Labels the data has and this list does not name follow it, in the order
+    `x_order` gives them.  Every line's points are drawn in axis order.  For a
+    caller whose labels do not sort themselves, such as month names written
+    `Jan`, `Feb`; a name this list has and no series does is an empty place on
+    the axis.
+    - `colours` (arrayref of CSS colours, optional) - the colour of each
+    series, in the order the series are given (`['#1f6fd0', '#e6b800']`: the
+    first series blue, the second yellow).  A series past the end of the list takes
+    the colour at its place counted round again.  A value that is not a CSS colour
+    (`#rrggbb`, a name, `rgb(...)`) is left out of the list.  It wins over
+    `scheme`.  An empty list, or one holding no colour, leaves the scheme in force.
     - `x_label` (string, default `''`) - Label shown below the X axis.
     - `y_label` (string, default `''`) - Label shown beside the Y axis.
     - `animated` (boolean, default 0) - If true each line draws itself left
@@ -1984,6 +1996,9 @@ post result.svg_id = opts.id // "chart"
 post L = the labels of every series, first-seen order, as strings
 post opts.x_order ≠ 'data' ∧ ∀ l ∈ L . numeric(l)
                                 ⇒ the X domain is L sorted numerically
+post opts.colours holds a CSS colour
+                                ⇒ series i is drawn in the (i mod n)th of those colours,
+                                  whatever opts.scheme is
 post opts.x_order = 'auto' ∧ ∀ l ∈ L . iso_date(l)
                                 ⇒ the X domain is L sorted as strings
 post opts.x_order = 'sort' ∧ ∃ l ∈ L . ¬numeric(l)
